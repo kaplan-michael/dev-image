@@ -1,4 +1,4 @@
-FROM registry.fedoraproject.org/fedora:44@sha256:db99246427f7ed618f836363686e0aae7397821493e6cbf35f4edf06348b2683
+FROM registry.fedoraproject.org/fedora:44@sha256:05aea981d0bf315c4dc8f8c9cfc6b7e382db6141d2b132c4e6269aabf2c1e299
 
 # Fedora development userspace for a Microsandbox Linux VM.
 # Microsandbox provides the guest kernel and optional PID 1 handoff.
