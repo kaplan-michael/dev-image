@@ -43,14 +43,15 @@ runuser -u dev -- /home/dev/.local/bin/npm install --global --ignore-scripts=fal
     --dangerously-allow-all-scripts --min-release-age=0 --no-audit \
     "@anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}" \
     "@openai/codex@${CODEX_VERSION}" \
+    "@openai/codex-security@${CODEX_SECURITY_VERSION}" \
     "@earendil-works/pi-coding-agent@${PI_VERSION}" \
     "opencode-ai@${OPENCODE_VERSION}" \
     "pnpm@${PNPM_VERSION}"
 # Direct commands and root shells can also find the preinstalled tools.
-for tool in npm npx claude codex pi opencode pnpm pnpx; do
+for tool in npm npx claude codex codex-security cs pi opencode pnpm pnpx; do
     ln -s "/home/dev/.local/bin/$tool" "/usr/local/bin/$tool"
 done
-for agent in npm claude codex pi opencode pnpm; do
+for agent in npm claude codex codex-security pi opencode pnpm; do
     "$agent" --version
 done
 
